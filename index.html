@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F7F7FB" />
+    <meta
+      name="description"
+      content="VIOLET METRICS — аналитика продаж онлайн-школы, конверсии и расчёт численности команды на демонстрационных данных."
+    />
+    <title>VIOLET METRICS — Аналитика отдела продаж</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#overview">Перейти к аналитике</a>
+    <aside class="sidebar" aria-label="Навигация по панели">
+      <a class="brand" href="#overview" aria-label="VIOLET METRICS — обзор">
+        <img src="./assets/favicon.svg" width="40" height="40" alt="" />
+        <span class="brand-name"
+          >VIOLET<span> METRICS</span><small>Панель аналитики</small></span
+        >
+      </a>
+      <nav class="side-nav section-nav" aria-label="Разделы аналитики">
+        <p class="nav-caption">Рабочее пространство</p>
+        <a href="#overview" data-nav="overview" aria-current="location"
+          ><svg class="icon">
+            <use href="./assets/icons.svg#layout-dashboard" /></svg
+          >Обзор</a
+        >
+        <a href="#dynamics" data-nav="dynamics"
+          ><svg class="icon">
+            <use href="./assets/icons.svg#chart-no-axes-combined" /></svg
+          >Динамика обращений</a
+        >
+        <a href="#team" data-nav="team"
+          ><svg class="icon"><use href="./assets/icons.svg#users-round" /></svg
+          >Эффективность команды</a
+        >
+        <a href="#funnel" data-nav="funnel"
+          ><svg class="icon"><use href="./assets/icons.svg#list-filter" /></svg
+          >Воронка продаж</a
+        >
+        <a href="#staffing" data-nav="staffing"
+          ><svg class="icon"><use href="./assets/icons.svg#calculator" /></svg
+          >Калькулятор штата</a
+        >
+        <a href="#decision" data-nav="decision"
+          ><svg class="icon"><use href="./assets/icons.svg#target" /></svg
+          >Рекомендация</a
+        >
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note">
+          <svg class="icon"><use href="./assets/icons.svg#info" /></svg>
+          <div>
+            <strong>Демонстрационный проект</strong>
+            <p>Данные онлайн-школы за июнь – август 2026 года.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <a
+          class="brand mobile-brand"
+          href="#overview"
+          aria-label="VIOLET METRICS — обзор"
+        >
+          <img src="./assets/favicon.svg" width="34" height="34" alt="" />
+          <span class="brand-name">VIOLET<span> METRICS</span></span>
+        </a>
+        <div class="breadcrumb" aria-label="Текущий раздел">
+          <span>Аналитика</span
+          ><svg class="icon">
+            <use href="./assets/icons.svg#chevron-right" /></svg
+          ><span id="current-section">Обзор</span>
+        </div>
+        <div class="topbar-end">
+          <span class="demo-tag"><span></span>Демо-данные</span>
+          <button
+            type="button"
+            class="mobile-nav-toggle"
+            aria-label="Открыть меню разделов"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg class="icon open-icon">
+              <use href="./assets/icons.svg#menu" /></svg
+            ><svg class="icon close-icon">
+              <use href="./assets/icons.svg#x" />
+            </svg>
+          </button>
+        </div>
+        <nav
+          class="mobile-nav section-nav"
+          id="mobile-nav"
+          aria-label="Разделы аналитики"
+          hidden
+        >
+          <a href="#overview" data-nav="overview" aria-current="location"
+            ><svg class="icon">
+              <use href="./assets/icons.svg#layout-dashboard" /></svg
+            >Обзор</a
+          >
+          <a href="#dynamics" data-nav="dynamics"
+            ><svg class="icon">
+              <use href="./assets/icons.svg#chart-no-axes-combined" /></svg
+            >Динамика обращений</a
+          >
+          <a href="#team" data-nav="team"
+            ><svg class="icon">
+              <use href="./assets/icons.svg#users-round" /></svg
+            >Эффективность команды</a
+          >
+          <a href="#funnel" data-nav="funnel"
+            ><svg class="icon">
+              <use href="./assets/icons.svg#list-filter" /></svg
+            >Воронка продаж</a
+          >
+          <a href="#staffing" data-nav="staffing"
+            ><svg class="icon"><use href="./assets/icons.svg#calculator" /></svg
+            >Калькулятор штата</a
+          >
+          <a href="#decision" data-nav="decision"
+            ><svg class="icon"><use href="./assets/icons.svg#target" /></svg
+            >Рекомендация</a
+          >
+        </nav>
+      </header>
+
+      <main class="content">
+        <section
+          id="overview"
+          class="section overview"
+          aria-labelledby="page-title"
+        >
+          <div class="overview-heading">
+            <div>
+              <h1 id="page-title">Аналитика отдела продаж</h1>
+              <p class="page-description">
+                Обращения, конверсия и планирование собственного отдела.
+              </p>
+            </div>
+            <a class="button primary" href="#decision"
+              >Показать рекомендацию
+              <svg class="icon">
+                <use href="./assets/icons.svg#arrow-down-right" /></svg
+            ></a>
+          </div>
+          <div class="overview-toolbar">
+            <div class="period-label">
+              <svg class="icon">
+                <use href="./assets/icons.svg#calendar-days" /></svg
+              ><span>Отчётный период</span>
+            </div>
+            <div
+              class="segmented month-switch"
+              id="month-switch"
+              role="group"
+              aria-label="Отчётный период"
+            ></div>
+          </div>
+          <div class="kpi-grid" id="kpi-grid">
+            <article class="card kpi-card">
+              <div class="kpi-heading">
+                <span>Тёплые контакты</span
+                ><span class="metric-icon purple"
+                  ><svg class="icon">
+                    <use href="./assets/icons.svg#user-round-plus" /></svg
+                ></span>
+              </div>
+              <div class="kpi-value" id="kpi-warm"></div>
+              <p class="kpi-unit">В среднем за день</p>
+              <div class="kpi-bottom" id="warm-change"></div>
+            </article>
+            <article class="card kpi-card">
+              <div class="kpi-heading">
+                <span>Горячие заявки</span
+                ><span class="metric-icon purple"
+                  ><svg class="icon">
+                    <use href="./assets/icons.svg#flame" /></svg
+                ></span>
+              </div>
+              <div class="kpi-value" id="kpi-hot"></div>
+              <p class="kpi-unit">В среднем за день</p>
+              <div class="kpi-bottom" id="hot-change"></div>
+            </article>
+            <article class="card kpi-card">
+              <div class="kpi-heading">
+                <span>Вечерний поток</span
+                ><span class="metric-icon purple"
+                  ><svg class="icon"><use href="./assets/icons.svg#moon" /></svg
+                ></span>
+              </div>
+              <div class="kpi-value" id="kpi-evening"></div>
+              <p class="kpi-unit" id="kpi-evening-time"></p>
+              <div class="kpi-bottom context-note">
+                <span class="tiny-dot purple-dot"></span>Общий показатель
+              </div>
+            </article>
+            <article class="card kpi-card attention-card">
+              <div class="kpi-heading">
+                <span>Первое касание</span
+                ><span class="metric-icon amber"
+                  ><svg class="icon">
+                    <use href="./assets/icons.svg#clock-3" /></svg
+                ></span>
+              </div>
+              <div class="kpi-value" id="kpi-response"></div>
+              <p class="kpi-unit">Медианное время</p>
+              <div class="kpi-bottom context-note">
+                <span class="tiny-dot amber-dot"></span>Общий показатель
+              </div>
+            </article>
+          </div>
+          <div class="sr-only" id="month-announcement" aria-live="polite"></div>
+        </section>
+
+        <section id="dynamics" class="section" aria-labelledby="dynamics-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="dynamics-title">Динамика обращений</h2>
+              <p>Спрос на обучение и нагрузка отдела продаж.</p>
+            </div>
+          </div>
+          <div class="dynamics-grid">
+            <article class="card chart-card">
+              <div class="card-heading chart-heading">
+                <div>
+                  <h3>Входящий поток</h3>
+                  <p>Среднее количество в день</p>
+                </div>
+                <span class="outline-tag"
+                  ><svg class="icon">
+                    <use href="./assets/icons.svg#calendar-range" /></svg
+                  >Июн – авг, 2026</span
+                >
+              </div>
+              <div class="chart-legend" aria-label="Условные обозначения">
+                <span><i class="legend-swatch warm"></i>Тёплые контакты</span
+                ><span><i class="legend-swatch hot"></i>Горячие заявки</span>
+              </div>
+              <div
+                class="chart"
+                id="monthly-chart"
+                role="group"
+                aria-label="График среднего количества обращений по месяцам"
+              ></div>
+              <p class="chart-note">
+                <svg class="icon"><use href="./assets/icons.svg#info" /></svg
+                >Данные представлены помесячно, среднее за день.
+              </p>
+            </article>
+            <article class="card peaks-card">
+              <div class="card-heading">
+                <div>
+                  <h3>Пиковая нагрузка</h3>
+                  <p>Нагрузка в периоды живых запусков</p>
+                </div>
+                <span class="metric-icon amber"
+                  ><svg class="icon"><use href="./assets/icons.svg#zap" /></svg
+                ></span>
+              </div>
+              <div class="peak-main">
+                <strong id="peak-live"></strong
+                ><span>контактов в среднем за день живого запуска</span>
+              </div>
+              <div class="peak-pair">
+                <div>
+                  <strong id="peak-max"></strong><span>Макс. контактов</span>
+                </div>
+                <div>
+                  <strong id="peak-hot"></strong
+                  ><span>Макс. горячих заявок</span>
+                </div>
+              </div>
+              <div class="evening-block">
+                <div class="evening-label">
+                  <span
+                    ><svg class="icon">
+                      <use href="./assets/icons.svg#moon" /></svg
+                    >Вечерняя нагрузка</span
+                  ><strong id="peak-evening"></strong>
+                </div>
+                <div
+                  class="progress-track"
+                  id="evening-progress"
+                  role="progressbar"
+                  aria-label="Доля вечерних контактов"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <span></span>
+                </div>
+                <p id="peak-evening-time"></p>
+              </div>
+              <div class="peak-footer">
+                <div>
+                  <svg class="icon">
+                    <use href="./assets/icons.svg#calendar-days" /></svg
+                  ><span id="work-days"></span>
+                </div>
+                <div>
+                  <svg class="icon"><use href="./assets/icons.svg#clock" /></svg
+                  ><span id="peak-duration"></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="team" class="section" aria-labelledby="team-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="team-title">Эффективность текущей команды</h2>
+              <p>Ресурсы подрядчика и скорость обработки обращений.</p>
+            </div>
+          </div>
+          <div class="team-grid">
+            <article class="card activity-card">
+              <div class="card-heading">
+                <div>
+                  <h3>Ресурсы и активность</h3>
+                  <p>Фактические показатели текущего отдела</p>
+                </div>
+              </div>
+              <div class="activity-grid" id="activity-grid"></div>
+              <p class="fine-print">
+                <svg class="icon"><use href="./assets/icons.svg#info" /></svg
+                >Телефонная активность указана с учётом гудков; дневные
+                показатели активности — на менеджера.
+              </p>
+            </article>
+            <article class="card response-card">
+              <div class="card-heading">
+                <div>
+                  <h3>Скорость обработки</h3>
+                  <p>Время до первого ответа клиенту</p>
+                </div>
+                <span class="status-pill warning"
+                  ><svg class="icon">
+                    <use href="./assets/icons.svg#clock-3" /></svg
+                  >Зона риска</span
+                >
+              </div>
+              <div class="response-median">
+                <strong id="response-median"></strong
+                ><span>Медиана первого касания</span>
+              </div>
+              <div id="response-bars" class="response-bars"></div>
+              <div class="response-note">
+                <svg class="icon"><use href="./assets/icons.svg#info" /></svg>
+                <p>
+                  Скорость первого ответа требует внимания, особенно для горячих
+                  заявок.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="funnel" class="section" aria-labelledby="funnel-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="funnel-title">Воронка продаж</h2>
+              <p>Путь клиента от обращения до полной оплаты.</p>
+            </div>
+          </div>
+          <article class="card funnel-card">
+            <div class="card-heading funnel-heading">
+              <div>
+                <h3>Конверсия этапов</h3>
+                <p>На 100 поступивших обращений</p>
+              </div>
+              <div
+                class="segmented funnel-switch"
+                id="funnel-switch"
+                role="group"
+                aria-label="Тип обращений"
+              ></div>
+            </div>
+            <div class="funnel-layout">
+              <div
+                id="funnel-stages"
+                class="funnel-stages"
+                aria-live="polite"
+              ></div>
+              <aside
+                class="conversion-card"
+                aria-label="Итоговая конверсия"
+                aria-live="polite"
+              >
+                <div class="conversion-heading">
+                  <span class="metric-icon purple"
+                    ><svg class="icon">
+                      <use href="./assets/icons.svg#target" /></svg></span
+                  ><span>Итоговая конверсия</span>
+                </div>
+                <div class="conversion-value" id="conversion-value"></div>
+                <p id="conversion-description"></p>
+                <div class="conversion-divider"></div>
+                <div class="conversion-foot">
+                  <svg class="icon">
+                    <use href="./assets/icons.svg#calendar-clock" /></svg
+                  ><span>Полная оплата в течение 14 дней</span>
+                </div>
+              </aside>
+            </div>
+          </article>
+        </section>
+
+        <section id="staffing" class="section" aria-labelledby="staffing-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="staffing-title">Калькулятор штата</h2>
+              <p>Оцените ежедневную загрузку и требуемую численность отдела.</p>
+            </div>
+          </div>
+          <article class="card staffing-card">
+            <div class="staffing-layout">
+              <div class="staffing-control">
+                <div class="card-heading">
+                  <div>
+                    <h3>Менеджеры в смене</h3>
+                    <p>Настройте размер ежедневной команды</p>
+                  </div>
+                  <span class="metric-icon purple"
+                    ><svg class="icon">
+                      <use href="./assets/icons.svg#calculator" /></svg
+                  ></span>
+                </div>
+                <div class="slider-heading">
+                  <output for="staff-slider" id="staff-count"></output
+                  ><span id="staff-status" class="status-pill"></span>
+                </div>
+                <label class="sr-only" for="staff-slider"
+                  >Количество менеджеров в смене</label
+                >
+                <div class="slider-wrap">
+                  <input
+                    type="range"
+                    id="staff-slider"
+                    step="1"
+                    aria-describedby="staff-inputs"
+                  />
+                  <div class="range-labels">
+                    <span id="range-min"></span><span id="range-max"></span>
+                  </div>
+                </div>
+                <div class="staff-inputs" id="staff-inputs"></div>
+              </div>
+              <div class="staffing-results" aria-live="polite">
+                <div class="result-tile">
+                  <span>Полезные часы команды</span
+                  ><strong id="staff-hours"></strong
+                  ><small id="staff-required"></small>
+                </div>
+                <div class="result-tile">
+                  <span>Нагрузка на менеджера</span
+                  ><strong id="staff-load"></strong
+                  ><small>Требуемые часы в день</small>
+                </div>
+                <div class="result-tile">
+                  <span>Загрузка команды</span
+                  ><strong id="staff-utilization"></strong>
+                  <div
+                    class="progress-track utilization-track"
+                    id="utilization-progress"
+                    role="progressbar"
+                    aria-label="Загрузка доступной мощности"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <span></span>
+                  </div>
+                </div>
+                <div class="result-tile" id="staff-difference-tile">
+                  <span id="staff-difference-label"></span
+                  ><strong id="staff-difference"></strong
+                  ><small>Полезных часов в день</small>
+                </div>
+              </div>
+            </div>
+            <div class="staff-plan">
+              <div class="plan-heading">
+                <h3>План штатной численности</h3>
+                <p id="staff-plan-basis"></p>
+              </div>
+              <div class="plan-grid" id="staff-plan-grid"></div>
+              <p class="fine-print plan-note" id="reserve-note"></p>
+            </div>
+          </article>
+        </section>
+
+        <section id="decision" class="section" aria-labelledby="decision-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="decision-title">Управленческое решение</h2>
+              <p>Рекомендация по переходу на собственный отдел продаж.</p>
+            </div>
+          </div>
+          <article class="decision-card">
+            <div class="decision-content">
+              <span class="decision-tag"
+                ><svg class="icon"><use href="./assets/icons.svg#target" /></svg
+                >Рекомендуем пилотный переход</span
+              >
+              <h3>Создать собственный отдел продаж</h3>
+              <p id="decision-copy"></p>
+              <ul class="decision-priorities">
+                <li>
+                  <svg class="icon"><use href="./assets/icons.svg#moon" /></svg
+                  >Усилить вечерние смены
+                </li>
+                <li>
+                  <svg class="icon"><use href="./assets/icons.svg#zap" /></svg
+                  >Ускорить горячие заявки
+                </li>
+                <li>
+                  <svg class="icon"><use href="./assets/icons.svg#clock" /></svg
+                  >Контролировать первый ответ
+                </li>
+              </ul>
+            </div>
+            <div class="decision-numbers">
+              <div>
+                <span>Базовый штат</span><strong id="decision-base"></strong
+                ><small>График 5/2</small>
+              </div>
+              <div>
+                <span>Рекомендуемый штат</span
+                ><strong id="decision-reserve"></strong
+                ><small id="decision-reserve-label"></small>
+              </div>
+            </div>
+          </article>
+        </section>
+        <footer class="footer">
+          <span>© 2026 VIOLET METRICS</span
+          ><span>Designed &amp; Developed by <strong>Alikcs</strong></span
+          ><span>All rights reserved.</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
